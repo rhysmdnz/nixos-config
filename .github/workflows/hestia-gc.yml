@@ -21,7 +21,7 @@ jobs:
       contents: read
     steps:
       - uses: DeterminateSystems/nix-installer-action@v23
-      - uses: Mic92/hestia@v3.1.0
+      - uses: Mic92/hestia@v3.2.0
         with:
           version: v3.1.0
           read-only: true

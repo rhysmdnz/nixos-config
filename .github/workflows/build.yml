@@ -17,14 +17,14 @@ jobs:
           extra-conf: |
             extra-substituters = https://cache.memes.nz/cache https://nix-community.cachix.org
             extra-trusted-public-keys = cache:/89NJtgM/IWySqvXSsfNiWWOhSdXcOj6AmHZcVkwLyA= nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs=
-      - uses: Mic92/hestia@v3.1.0
+      - uses: Mic92/hestia@v3.2.0
         with:
           version: v3.1.0
           upstream-cache-filter: true
           upstream-cache-key-names: cache.nixos.org-1 nix-community.cachix.org-1
           filter-drv-closures: true
       - id: matrix
-        uses: Mic92/hestia/matrix@v3.1.0
+        uses: Mic92/hestia/matrix@v3.2.0
         with:
           flake: ".#checks"
           nix-eval-jobs: "nix run --inputs-from . nixpkgs#nix-eval-jobs --"
@@ -52,7 +52,7 @@ jobs:
             download-buffer-size = 524288000
             extra-substituters = https://cache.memes.nz/cache https://nix-community.cachix.org
             extra-trusted-public-keys = cache:/89NJtgM/IWySqvXSsfNiWWOhSdXcOj6AmHZcVkwLyA= nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs=
-      - uses: Mic92/hestia@v3.1.0
+      - uses: Mic92/hestia@v3.2.0
         with:
           version: v3.1.0
           upstream-cache-filter: true
